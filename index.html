@@ -1,37 +1,360 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Spendwell</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spendwell — Budget, splits and tax time, on your iPhone</title>
+  <meta name="description" content="Spendwell brings your budget, your shared bills and your receipts together on your iPhone. No account, no bank login, and nothing leaves your phone.">
+  <meta name="theme-color" content="#f7f6f2">
+  <link rel="canonical" href="https://mark22d-kaijunumber8.github.io/spendwell/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="apple-itunes-app" content="app-id=6842816655">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spendwell — Budget, splits and tax time">
+  <meta property="og:description" content="Your budget, your shared bills and your receipts, together on your iPhone. No account, no bank login.">
+  <meta property="og:url" content="https://mark22d-kaijunumber8.github.io/spendwell/">
+  <meta property="og:image" content="https://mark22d-kaijunumber8.github.io/spendwell/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Spendwell","operatingSystem":"iOS 26 or later","applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"AUD"},"installUrl":"https://apps.apple.com/app/id6842816655"}
+  </script>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <main>
-    <nav>
-      <a href="./" aria-current="page">Spendwell</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <img class="icon" src="icon.png" alt="">
-    <h1>Spendwell</h1>
-    <p class="lede">Your budget, your shared bills and your receipts, together on your iPhone. No account, no sign-in, and nothing sent to us.</p>
+  <header class="head" data-head>
+    <div class="frame head__in">
+      <a class="mark" href="#top">Spendwell</a>
+      <nav aria-label="Sections">
+        <ul class="head__nav">
+          <li><a href="#split">Split</a></li>
+          <li><a href="#budget">Budget</a></li>
+          <li><a href="#tax">Tax time</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+        </ul>
+      </nav>
+      <a class="head__cta link" href="https://apps.apple.com/app/id6842816655">Download <span aria-hidden="true">↗</span></a>
+    </div>
+    <i class="head__read" aria-hidden="true"></i>
+  </header>
 
-    <h2>See where it goes</h2>
-    <p>Add your bank statements as a CSV or PDF, and every line is sorted into a category. Set a budget for the ones you care about and see what's left at a glance. Transfers between your own accounts are found and left out, so they aren't counted as spending.</p>
+  <main id="main">
+    <section class="intro" id="top" aria-labelledby="title">
+      <div class="frame grid">
+        <p class="intro__kicker" data-rise>Spendwell for iPhone</p>
+        <h1 id="title" class="intro__title"><span class="line"><span>Your money,</span></span> <span class="line"><span>in order.</span></span></h1>
+        <div class="intro__lede" data-rise style="--d:3">
+          <p>Spendwell brings your budget, your shared bills and your receipts into one quiet app. There's no account and no bank login, and nothing leaves your iPhone.</p>
+          <a class="link link--strong" href="https://apps.apple.com/app/id6842816655">Download on the App Store <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="intro__facts" data-stagger style="--d:4">
+          <div><dt>Price</dt><dd>Free</dd></div>
+          <div><dt>Requires</dt><dd>iPhone, iOS 26</dd></div>
+          <div><dt>Data collected</dt><dd>None</dd></div>
+        </dl>
+      </div>
 
-    <h2>Split a bill</h2>
-    <p>Scan the receipt, tap who had what, and see who owes who, with tips, surcharges and discounts shared by what each person had. When a friend pays you back and it shows on your statement, the bill is ticked off for you.</p>
+      <div class="frame">
+        <figure class="stage stage--hero fan">
+          <span class="device"><span class="glass"><img class="screen" src="img/split.jpg" width="644" height="1400" alt="Splitting a dinner bill by item between three people."><i class="island" aria-hidden="true"></i></span></span>
+          <span class="device device--open device--lead"><span class="glass"><img class="screen" src="img/duo-open.jpg" width="1004" height="1427" alt="The Money tab on iPhone Duo, unfolded: November's spending, income, what's left over and where it went." fetchpriority="high"></span></span>
+          <span class="device"><span class="glass"><img class="screen" src="img/receipt.jpg" width="644" height="1400" alt="A receipt matched to its line on the bank statement."><i class="island" aria-hidden="true"></i></span></span>
+        </figure>
+      </div>
+    </section>
 
-    <h2>Keep your receipts</h2>
-    <p>Take a photo of a receipt and it's matched to its line when your statement comes in. Mark the ones for work and they're ready at tax time.</p>
+    <section class="index" aria-label="What Spendwell does">
+      <div class="frame">
+        <ol class="index__list" data-stagger>
+          <li><a href="#split"><span class="num">01</span><b>Split</b><span>Share a bill by what each person actually had.</span></a></li>
+          <li><a href="#budget"><span class="num">02</span><b>Budget</b><span>See where every dollar goes, from your own statements.</span></a></li>
+          <li><a href="#tax"><span class="num">03</span><b>Tax time</b><span>Work expenses kept, matched, and ready for your tax agent.</span></a></li>
+        </ol>
+      </div>
+    </section>
 
-    <h2>It never connects to your bank</h2>
-    <p>Spendwell doesn't ask for your bank login and makes no network requests. You add statements yourself, they're read on your iPhone, and they stay there.</p>
+    <!-- 01 Split -->
+    <section class="chapter" id="split" aria-labelledby="split-title">
+      <div class="frame grid">
+        <p class="chapter__label"><span class="num">01</span> Split</p>
+        <div class="chapter__body">
+          <h2 id="split-title" class="fade">Split by what each person had.</h2>
+          <p class="lede fade">Scan the receipt and tap who had what. Shared plates are split between the people who shared them, and tips, surcharges and discounts follow what each person ordered. When a friend pays you back, the bill ticks itself off.</p>
+        </div>
 
-    <footer>&copy; 2026 Lun Do</footer>
+        <div class="film" data-film data-scene="3">
+          <ol class="film__steps">
+            <li><button type="button" class="film__step" data-go="0"><span class="num">1</span><b>Scan the receipt</b><span>Take a photo of the bill. The items and prices are read on your iPhone.</span><i class="film__bar"></i></button></li>
+            <li><button type="button" class="film__step" data-go="1"><span class="num">2</span><b>Check what was read</b><span>Every item and price, checked against the receipt's total.</span><i class="film__bar"></i></button></li>
+            <li><button type="button" class="film__step" data-go="2"><span class="num">3</span><b>Tap who had what</b><span>A shared plate is split between only the people who had it.</span><i class="film__bar"></i></button></li>
+            <li><button type="button" class="film__step is-on" data-go="3"><span class="num">4</span><b>Send who owes what</b><span>The surcharge follows what each person had. Send it to the group chat.</span><i class="film__bar"></i></button></li>
+          </ol>
+          <figure class="film__stage">
+            <div class="phone" role="img" aria-label="Spendwell scanning a dinner receipt, splitting it between Me, Sam and Priya, and showing who owes what: Me $18.89, Sam $54.09, Priya $33.17.">
+              <div class="ph-status" aria-hidden="true"><span>09:41</span><i></i></div>
+
+              <div class="sc sc--scan" aria-hidden="true">
+                <p class="scan__hint">Scanning…</p>
+                <div class="paper">
+                  <p class="paper__shop">LUIGI'S TRATTORIA</p>
+                  <p>12 Sample St, Example</p>
+                  <p>TAX INVOICE &nbsp;21/11/2026</p>
+                  <hr>
+                  <p><span>Margherita Pizza</span><span>24.00</span></p>
+                  <p><span>Garlic Bread</span><span>9.50</span></p>
+                  <p><span>2 Peroni @ 11.00</span><span>22.00</span></p>
+                  <p><span>Caesar Salad</span><span>19.00</span></p>
+                  <p><span>Tiramisu</span><span>14.00</span></p>
+                  <p><span>Sparkling Water</span><span>8.00</span></p>
+                  <hr>
+                  <p><span>Weekend surcharge 10%</span><span>9.65</span></p>
+                  <p class="paper__total"><span>TOTAL</span><span>106.15</span></p>
+                  <i class="scanline"></i>
+                </div>
+                <i class="corners"></i>
+                <i class="shutter"></i>
+              </div>
+
+              <div class="sc sc--bill" aria-hidden="true">
+                <div class="app-nav"><i class="ic ic--back"></i><b>Luigi's Trattoria</b><i class="ic ic--more"></i></div>
+                <p class="app-cap">Who's splitting?</p>
+                <div class="people"><span><i class="av av--m">M</i>Me</span><span><i class="av av--s">S</i>Sam</span><span><i class="av av--p">P</i>Priya</span></div>
+                <p class="app-read"><i class="ok"></i>Read from the receipt. Adds up to $106.15.</p>
+                <p class="app-cap">Items</p>
+                <ul class="app-card items">
+                  <li style="--r:0"><span class="it">Margherita Pizza</span><span class="who"><i class="av av--s" style="--a:0">S</i></span><span class="pr">$24.00</span></li>
+                  <li style="--r:1"><span class="it">Garlic Bread<small>Shared by everyone</small></span><span class="who"><i class="av av--m" style="--a:1">M</i><i class="av av--s" style="--a:2">S</i><i class="av av--p" style="--a:3">P</i></span><span class="pr">$9.50</span></li>
+                  <li style="--r:2"><span class="it">Peroni<small>2 × $11.00</small></span><span class="who"><i class="av av--s" style="--a:4">S</i></span><span class="pr">$22.00</span></li>
+                  <li style="--r:3"><span class="it">Caesar Salad</span><span class="who"><i class="av av--p" style="--a:5">P</i></span><span class="pr">$19.00</span></li>
+                  <li style="--r:4"><span class="it">Tiramisu</span><span class="who"><i class="av av--m" style="--a:6">M</i></span><span class="pr">$14.00</span></li>
+                  <li style="--r:5"><span class="it">Sparkling Water</span><span class="who"><i class="av av--p" style="--a:7">P</i></span><span class="pr">$8.00</span></li>
+                </ul>
+                <p class="app-cap">Extras</p>
+                <div class="app-card extra"><span>Weekend Surcharge 10%</span><span class="pr">$9.65</span></div>
+                <i class="tap"></i>
+                <div class="app-cta">Who owes what</div>
+              </div>
+
+              <div class="sc sc--owes" aria-hidden="true">
+                <div class="sheet">
+                  <i class="grab"></i>
+                  <b class="sheet__title">Who owes what</b>
+                  <p class="sheet__sub">Luigi's Trattoria · paid by Me</p>
+                  <ul class="app-card owes">
+                    <li><i class="av av--m">M</i><span>Me</span><b data-to="1889">$18.89</b></li>
+                    <li><i class="av av--s">S</i><span>Sam</span><b data-to="5409">$54.09</b></li>
+                    <li><i class="av av--p">P</i><span>Priya</span><b data-to="3317">$33.17</b></li>
+                  </ul>
+                  <p class="sheet__total"><span>Bill total</span><span>$106.15</span></p>
+                  <div class="app-cta app-cta--send">Send to the group chat</div>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+
+        <dl class="spec" data-stagger>
+          <div><dt>Scan</dt><dd>Take a photo of the receipt and the items are read for you, on your iPhone.</dd></div>
+          <div><dt>Shared plates</dt><dd>Split evenly between only the people who shared them.</dd></div>
+          <div><dt>Extras</dt><dd>Tips, surcharges and discounts, in proportion to what each person had.</dd></div>
+          <div><dt>Trips</dt><dd>Put a weekend's bills together and everyone settles up once.</dd></div>
+          <div><dt>Paid back</dt><dd>Ticked off when the repayment shows on your statement.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 02 Budget -->
+    <section class="chapter" id="budget" aria-labelledby="budget-title">
+      <div class="frame grid">
+        <p class="chapter__label"><span class="num">02</span> Budget</p>
+        <div class="chapter__body">
+          <h2 id="budget-title" class="fade">See where every dollar goes.</h2>
+          <p class="lede fade">Download a statement from your internet banking and add it. Spendwell reads it on your iPhone, checks every line against the balance, and sorts each one into a category, so the month makes sense at a glance. It never asks for your bank login.</p>
+        </div>
+
+        <figure class="importer" data-importer>
+          <div class="importer__head">
+            <span class="importer__file">November statement <small>CSV or PDF</small></span>
+            <span class="importer__status"><span class="s1">Reading 6 lines…</span><span class="s2">6 lines read. 1 transfer left out.</span></span>
+          </div>
+          <p class="importer__cols" aria-hidden="true"><span><small>Before</small>Your bank's file</span><span><small>After</small>In Spendwell</span></p>
+          <ol class="importer__rows">
+            <li style="--i:0"><code>17/11/2026,3250.00,"SALARY ACME PTY LTD"</code><span class="clean"><b>Acme</b><em class="cat cat--pay">Pay</em><span class="amt amt--in">+$3,250.00</span></span></li>
+            <li style="--i:1"><code>18/11/2026,-148.20,"BPAY ORIGIN ENERGY 123456"</code><span class="clean"><b>Origin Energy</b><em class="cat cat--bills">Bills</em><span class="amt">−$148.20</span></span></li>
+            <li style="--i:2" class="is-transfer"><code>19/11/2026,-500.00,"TRANSFER TO SAVINGS 000000"</code><span class="clean"><b>Your savings</b><em class="cat">Transfer, left out</em><span class="amt">−$500.00</span></span></li>
+            <li style="--i:3"><code>19/11/2026,-22.99,"NETFLIX.COM MELBOURNE AUS"</code><span class="clean"><b>Netflix</b><em class="cat cat--fun">Entertainment</em><span class="amt">−$22.99</span></span></li>
+            <li style="--i:4"><code>20/11/2026,-32.90,"UBER *EATS HELP.UBER.COM"</code><span class="clean"><b>Uber Eats</b><em class="cat cat--eat">Eating out</em><span class="amt">−$32.90</span></span></li>
+            <li style="--i:5"><code>21/11/2026,-84.35,"VISA PURCHASE WOOLWORTHS 1234 SYDNEY NS AUS"</code><span class="clean"><b>Woolworths</b><em class="cat cat--groc">Groceries</em><span class="amt">−$84.35</span></span></li>
+          </ol>
+          <p class="importer__check"><i class="ok" aria-hidden="true"></i><span>Every line checks out against the running balance, from $1,906.12 to $4,367.68.</span></p>
+          <figcaption>A sample statement and how Spendwell reads it. Shown here as a CSV download; PDF statements work too.</figcaption>
+        </figure>
+
+        <p class="banks fade">Knows the CSV downloads of <b>CommBank</b>, <b>Westpac</b>, <b>NAB</b>, <b>ANZ</b>, <b>Macquarie</b>, <b>ING</b> and <b>Up</b>, and reads PDF statements too, from everyday accounts to credit cards and loans.</p>
+
+        <figure class="stage stage--pair fade">
+          <span class="device"><span class="glass"><img class="screen" src="img/where.jpg" width="644" height="1400" alt="Where it went: spending by category, with Groceries over its budget." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
+          <span class="device"><span class="glass"><img class="screen" src="img/year.jpg" width="644" height="1400" alt="Your 2026: the year's spending, biggest months and categories." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
+          <figcaption>Where it went, and the year in review.</figcaption>
+        </figure>
+
+        <dl class="spec" data-stagger>
+          <div><dt>Checked, line by line</dt><dd>Each line is checked against the running balance and the statement's own totals, so a missing line shows up rather than hiding.</dd></div>
+          <div><dt>Transfers</dt><dd>Money moved between your own accounts is found and left out of your spending.</dd></div>
+          <div><dt>Budgets</dt><dd>For any category, with what's left shown as you go and a quiet note if it goes over.</dd></div>
+          <div><dt>Monthly charges</dt><dd>Rent, phone plans and subscriptions are found for you, with a heads-up when one goes up in price.</dd></div>
+          <div><dt>Bill reminders</dt><dd>A notification the day before a bill comes out, so there's time to top up the account.</dd></div>
+          <div><dt>Buy now, pay later</dt><dd>Afterpay and Klarna plans, with the instalments still to come.</dd></div>
+          <div><dt>Matched for you</dt><dd>Receipts find their payment, and when a friend pays you back, their part of the bill ticks itself off.</dd></div>
+          <div><dt>Goals and loans</dt><dd>Savings goals followed by an account's balance, and loans with what's still owed.</dd></div>
+          <div><dt>Your year</dt><dd>Your biggest months, your average month and where it all went.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03 Tax time -->
+    <section class="chapter" id="tax" aria-labelledby="tax-title">
+      <div class="frame grid">
+        <p class="chapter__label"><span class="num">03</span> Tax time</p>
+        <div class="chapter__body">
+          <h2 id="tax-title" class="fade">Work expenses, ready by 30 June.</h2>
+          <p class="lede fade">Photograph a receipt or save an emailed invoice. Spendwell reads it on your iPhone, finds the payment on your statement, and keeps it with the financial year it belongs to. Mark what was for work, and at tax time give your agent a spreadsheet and a PDF of every receipt.</p>
+        </div>
+
+        <figure class="taxflow" data-taxflow>
+          <div class="tf tf--a">
+            <p class="tf__cap"><span class="num">1</span>Keep the receipt</p>
+            <div class="tf__card paper paper--sm">
+              <p class="paper__shop">OFFICEWORKS</p>
+              <p>TAX INVOICE &nbsp;20/11/2026</p>
+              <hr>
+              <p><span>Monitor Arm</span><span>64.50</span></p>
+              <p><span>A4 Notebooks 3pk</span><span>24.50</span></p>
+              <hr>
+              <p class="paper__total"><span>TOTAL</span><span>89.00</span></p>
+            </div>
+            <p class="tf__note">A photo, a scan or an emailed invoice, read on your iPhone.</p>
+          </div>
+          <i class="tf__link" aria-hidden="true"></i>
+          <div class="tf tf--b">
+            <p class="tf__cap"><span class="num">2</span>Matched to the statement</p>
+            <div class="tf__card">
+              <p class="tf__line"><span>OFFICEWORKS 0345 SYDNEY<small>Mon 23 Nov · Everyday account</small></span><b>−$89.00</b></p>
+              <p class="tf__badge"><i class="ok" aria-hidden="true"></i>Receipt matched</p>
+              <p class="tf__toggle"><span>Work expense</span><i class="switch" aria-hidden="true"></i></p>
+            </div>
+            <p class="tf__note">Found by amount and date, even when the payment goes through days later.</p>
+          </div>
+          <i class="tf__link" aria-hidden="true"></i>
+          <div class="tf tf--c">
+            <p class="tf__cap"><span class="num">3</span>Ready at tax time</p>
+            <div class="tf__card">
+              <p class="tf__title">Work expenses<small>1 July 2026 to 30 June 2027</small></p>
+              <p class="tf__total" data-total-from="119560" data-total-to="128460">$1,284.60</p>
+              <p class="tf__row"><span>Marked</span><span data-marked-from="16" data-marked-to="17">17</span></p>
+              <p class="tf__row"><span>Paid in cash</span><span>2</span></p>
+              <p class="tf__warn">1 has no receipt kept</p>
+              <p class="tf__share"><span>Spreadsheet</span><span>Receipts PDF</span></p>
+            </div>
+            <p class="tf__note">A spreadsheet and a PDF of every receipt, for your tax agent.</p>
+          </div>
+          <figcaption class="sr">A receipt from Officeworks for $89.00 is matched to its payment on the statement, marked as a work expense, and added to the financial year's work expenses, now $1,284.60.</figcaption>
+        </figure>
+
+        <figure class="stage stage--pair fade">
+          <span class="device"><span class="glass"><img class="screen" src="img/receipt.jpg" width="644" height="1400" alt="A Bunnings receipt matched to its line on the statement." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
+          <span class="device"><span class="glass"><img class="screen" src="img/tax.jpg" width="644" height="1400" alt="Tax time: the year's work expenses, ready to share." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
+          <figcaption>A matched receipt, and tax time.</figcaption>
+        </figure>
+
+        <dl class="spec" data-stagger>
+          <div><dt>Any receipt</dt><dd>A photo, a scan, or an invoice that came by email as a PDF. It's read on your iPhone; nothing is uploaded.</dd></div>
+          <div><dt>Matched</dt><dd>Paired with its payment by amount and date, and by the shop's name when there's more than one.</dd></div>
+          <div><dt>Financial year</dt><dd>Kept by the Australian financial year, 1 July to 30 June.</dd></div>
+          <div><dt>Paid in cash</dt><dd>Counted from the receipt, since no statement will have it.</dd></div>
+          <div><dt>Missing receipts</dt><dd>Work expenses without a receipt are pointed out, since the ATO asks for one as proof.</dd></div>
+          <div><dt>For your tax agent</dt><dd>A spreadsheet of the date, shop, amount and account for each expense, and a PDF with a page for every receipt.</dd></div>
+          <div><dt>Backup</dt><dd>Receipts are saved to your own iCloud Drive.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Also -->
+    <section class="chapter chapter--also" aria-labelledby="also-title">
+      <div class="frame grid">
+        <p class="chapter__label">Also</p>
+        <div class="chapter__body">
+          <h2 id="also-title" class="fade">The small things, done properly.</h2>
+        </div>
+        <ul class="also" data-stagger>
+          <li><b>Statement reminder</b><span>A monthly nudge to add your new statements.</span></li>
+          <li><b>Search</b><span>Find any payment by the shop, the category or the amount.</span></li>
+          <li><b>Monthly recap</b><span>A short look back once a month's statements are in.</span></li>
+          <li><b>Widget</b><span>This month's spending on your Home Screen.</span></li>
+          <li><b>Face ID</b><span>Lock the Money tab, and amounts stay hidden until you unlock it.</span></li>
+          <li><b>No setup</b><span>No account to make and no bank to connect. Open it and start.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="chapter chapter--privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="frame grid">
+        <p class="chapter__label">Privacy</p>
+        <div class="chapter__body">
+          <h2 id="privacy-title" class="fade">Nothing leaves your iPhone.</h2>
+          <p class="lede fade">Spendwell has no account and no server, and it never asks for your bank login. Your statements, bills and receipts are read on your iPhone and stay there.</p>
+        </div>
+        <dl class="facts" data-stagger data-roll>
+          <div><dt>0</dt><dd>Accounts to create</dd></div>
+          <div><dt>0</dt><dd>Bank logins asked for</dd></div>
+          <div><dt>0</dt><dd>Requests sent to us</dd></div>
+          <div><dt>1</dt><dd>Backup, in your own iCloud&nbsp;Drive</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="chapter" aria-labelledby="faq-title">
+      <div class="frame grid">
+        <p class="chapter__label">Questions</p>
+        <div class="chapter__body">
+          <h2 id="faq-title" class="fade">Good to know.</h2>
+        </div>
+        <dl class="qa" data-stagger>
+          <div><dt>Does it connect to my bank?</dt><dd>No. Download a statement from your internet banking as a CSV or PDF and add it to Spendwell. It never asks for your bank login.</dd></div>
+          <div><dt>Which banks does it work with?</dt><dd>Any bank that lets you download a statement. It knows the CSV downloads of CommBank, Westpac, NAB, ANZ, Macquarie, ING and Up, and reads PDF statements too.</dd></div>
+          <div><dt>What does it cost?</dt><dd>Spendwell is free.</dd></div>
+          <div><dt>Where is my data kept?</dt><dd>On your iPhone. Receipts are also backed up to your own iCloud Drive, so they come back on a new phone. Nothing is sent to us.</dd></div>
+          <div><dt>Can it help at tax time?</dt><dd>Mark your work receipts and share them as a spreadsheet and a PDF. Your tax agent or the ATO can tell you what you can claim.</dd></div>
+          <div><dt>Do friends need the app to split a bill?</dt><dd>No. Only you need Spendwell. Send them what they owe however you like.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="close" aria-labelledby="close-title">
+      <div class="frame">
+        <h2 id="close-title" class="close__title" data-words><span class="line"><span>Spend</span></span> <span class="line"><span>well.</span></span></h2>
+        <p class="fade"><a class="link link--strong" href="https://apps.apple.com/app/id6842816655">Download Spendwell on the App Store <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
   </main>
+
+  <footer class="foot">
+    <div class="frame foot__in">
+      <p>© 2026 Lun Do</p>
+      <ul>
+        <li><a class="link" href="support.html">Support</a></li>
+        <li><a class="link" href="privacy.html">Privacy Policy</a></li>
+      </ul>
+      <p class="foot__note">This site uses no cookies and no analytics.</p>
+    </div>
+  </footer>
 </body>
 </html>
