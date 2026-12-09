@@ -51,15 +51,20 @@
   };
 
   // Things arrive as they come into view.
+  // A section heading starts masked away to nothing for its wipe, and Chrome counts a fully
+  // masked element as 0% on screen, so watching the heading itself never brought it in.
+  // The block it sits in is watched in its place.
+  const heads = new Map($$("h2.fade").map((h) => [h.parentElement, h]));
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
       if (!e.isIntersecting) continue;
-      e.target.classList.add("is-in");
+      (heads.get(e.target) || e.target).classList.add("is-in");
       io.unobserve(e.target);
       if (e.target === tax) onTaxIn();
     }
   }, { rootMargin: "0px 0px -10% 0px", threshold: 0.15 });
-  $$(".fade, [data-rise], [data-stagger], [data-words], [data-roll], [data-importer], [data-taxflow], .fan").forEach((el) => io.observe(el));
+  $$(".fade:not(h2), [data-rise], [data-stagger], [data-words], [data-roll], [data-importer], [data-taxflow], .fan").forEach((el) => io.observe(el));
+  heads.forEach((h, block) => io.observe(block));
 
   // The header: a hairline once the page moves, and a line that fills as you read down.
   const head = $("[data-head]");
