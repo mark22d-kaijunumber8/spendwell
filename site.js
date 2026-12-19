@@ -1,4 +1,4 @@
-// Spendwell. Plain JS, no dependencies, nothing sent anywhere.
+// Fizcal. Plain JS, no dependencies, nothing sent anywhere.
 // Everything here only adds motion: without it, the page is already complete.
 (() => {
   "use strict";
