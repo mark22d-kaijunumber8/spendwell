@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Share what you spend – Fizcal</title>
+<meta name="description" content="A mate invited you to a shared list on Fizcal.">
+<!-- An invite is a private thing: keep it out of search results and out of the Referer
+     header of anything this page links to. -->
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#f4f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121714" media="(prefers-color-scheme: dark)">
+<!--
+  Where every invite to a shared list in Fizcal lands:
+  https://mark22d-kaijunumber8.github.io/spendwell/join#s=TOKEN&n=NAME&t=LIST
+
+  Instagram and others open links in their own browser, which hands a bare icloud.com/share link
+  to no app. Any browser opens this page, and its button opens Fizcal through the app's own URL
+  scheme (fizcal://), which in-app browsers do pass on. Soonbound's join page works the same way.
+
+  The share token, the sender's name and the list's name are in the FRAGMENT (after #). A browser
+  never sends the fragment to the server, so none of them reach the website's logs; the script
+  reads it and hands it to the app untouched. The app side is SplitIt/Sharing/InviteLink.swift,
+  which holds the format the two agree on.
+
+  Self-contained on purpose: no stylesheet or script from the main page, so a change there can't
+  break the one page an invite depends on.
+-->
+<style>
+  :root {
+    --page: #f4f6f3; --card: #ffffff; --line: rgba(18,40,32,.12);
+    --ink: #16211c; --ink-2: #56635c; --ink-3: #6b776f;
+    --green: #08805f; --on-green: #ffffff; --wash: rgba(8,128,95,.09);
+    --text: -apple-system, "SF Pro Text", system-ui, "Helvetica Neue", sans-serif;
+    --display: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, "Helvetica Neue", sans-serif;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #121714; --card: #1c2320; --line: rgba(255,255,255,.12);
+      --ink: #eff4f1; --ink-2: #a7b3ad; --ink-3: #8b9790;
+      --green: #48cfa8; --on-green: #08261d; --wash: rgba(72,207,168,.12);
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    min-height: 100vh; min-height: 100dvh; color: var(--ink); background: var(--page);
+    font: 17px/1.5 var(--text); -webkit-font-smoothing: antialiased;
+    display: flex; align-items: center; justify-content: center;
+    padding: max(28px, env(safe-area-inset-top)) 22px max(28px, env(safe-area-inset-bottom));
+  }
+  main { width: 100%; max-width: 420px; text-align: center; }
+  .icon { width: 84px; height: 84px; border-radius: 19px; display: block; margin: 0 auto 26px; box-shadow: 0 0 0 1px var(--line); }
+  h1 { font: 700 clamp(26px, 7vw, 32px)/1.16 var(--display); letter-spacing: -.01em; text-wrap: balance; overflow-wrap: anywhere; }
+  h1 em { font-style: normal; color: var(--green); }
+  .lede { margin-top: 14px; color: var(--ink-2); text-wrap: pretty; }
+  .go { display: block; margin-top: 30px; padding: 17px 22px; border-radius: 999px; background: var(--green);
+    color: var(--on-green); font: 600 17px/1.2 var(--text); text-decoration: none; }
+  .go:active { opacity: .82; }
+  .get { display: block; margin-top: 12px; padding: 15px 22px; border-radius: 999px; background: var(--card);
+    color: var(--ink); font: 600 16px/1.2 var(--text); text-decoration: none; box-shadow: inset 0 0 0 1px var(--line); }
+  .get small { display: block; margin-top: 3px; font-weight: 400; font-size: 13px; color: var(--ink-3); }
+  .help { margin-top: 26px; padding: 15px 17px; border-radius: 16px; background: var(--wash);
+    color: var(--ink-2); font-size: 14px; line-height: 1.5; text-align: left; }
+  .help b { color: var(--ink); font-weight: 600; }
+  .fine { margin-top: 22px; font-size: 13px; color: var(--ink-3); text-wrap: pretty; }
+  .fine a { color: inherit; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" width="84" height="84" alt="Fizcal">
+
+  <!-- Filled in by the script below. Without JS this is what reads, and the App Store button
+       still works. -->
+  <h1 id="title">You&rsquo;ve been invited to a shared list</h1>
+  <p class="lede">Add what you buy, see what everyone else has, and Fizcal works out who owes whom.</p>
+
+  <a class="go" id="open" href="#" hidden>Open in Fizcal</a>
+  <a class="get" href="https://apps.apple.com/app/id6842816655">
+    Get Fizcal on the App Store<small>Free. Then come back and tap Open in Fizcal.</small></a>
+
+  <!-- Only shown inside an app's own browser (Instagram, Facebook, TikTok…), the one place the
+       button may need a second try. -->
+  <p class="help" id="inapp" hidden><b>Nothing happens?</b> Tap <b>•••</b> at the top of this
+  screen, choose <b>Open in external browser</b>, then tap Open in Fizcal again.</p>
+
+  <p class="help" id="notphone" hidden><b>Open this on your iPhone.</b> Fizcal is an iPhone app.
+  No iPhone? Ask your mate to add you by name instead.</p>
+
+  <p class="help" id="broken" hidden><b>This link looks incomplete.</b> Part of it may have been
+  cut off when it was sent. Ask them to send it again from the list in Fizcal.</p>
+
+  <p class="fine">Everyone in the list sees your name, your photo if you add one, and what you add.
+  <a href="./">What is Fizcal?</a></p>
+</main>
+<script>
+(function () {
+  // The fragment is "s=TOKEN&n=NAME&t=TITLE", percent-encoded. Read it, check it, and pass it on
+  // unchanged: the app parses the same string (InviteLink.parse).
+  var raw = location.hash.replace(/^#/, '');
+  var params = new URLSearchParams(raw);
+  var token = params.get('s') || '';
+  var name = (params.get('n') || '').trim();
+  var list = (params.get('t') || '').trim();
+  var ok = /^[A-Za-z0-9_-]{8,128}$/.test(token);
+
+  // Same rules as InviteLink.safe, so the page never shows what the app
+  // wouldn't write.
+  if (name.length > 40 || name.indexOf('@') >= 0 || (name.match(/\d/g) || []).length >= 5) name = '';
+  if (list.length > 60 || list.indexOf('@') >= 0 || (list.match(/\d/g) || []).length >= 5) list = '';
+
+  var ua = navigator.userAgent || '';
+  var iPhone = /iPhone|iPod/.test(ua) || (/iPad|Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var inApp = /Instagram|FBAN|FBAV|FB_IAB|Line\/|TikTok|musical_ly|Snapchat|Twitter|LinkedInApp/i.test(ua);
+
+  if (!ok) {
+    document.getElementById('broken').hidden = false;
+    return;
+  }
+
+  // textContent throughout: a name or a list is never HTML.
+  var title = document.getElementById('title');
+  if (name || list) {
+    var who = name || 'A mate';
+    var em = document.createElement('em');
+    em.textContent = who;
+    title.textContent = '';
+    title.appendChild(em);
+    title.appendChild(document.createTextNode(' invited you to ' + (list || 'a shared list')));
+    document.title = who + ' invited you to ' + (list || 'a shared list') + ' – Fizcal';
+  }
+
+  var open = document.getElementById('open');
+  open.href = 'fizcal://join#' + raw;
+  open.hidden = false;
+
+  if (inApp) document.getElementById('inapp').hidden = false;
+  if (!iPhone) document.getElementById('notphone').hidden = false;
+})();
+</script>
+</body>
+</html>
