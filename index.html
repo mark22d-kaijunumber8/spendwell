@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Fizcal — Budget, splits and tax time, on your iPhone</title>
-  <meta name="description" content="Fizcal (formerly Spendwell) brings your budget, your shared bills and your receipts together on your iPhone. No account, no bank login, and nothing leaves your phone.">
-  <meta name="theme-color" content="#f7f6f2">
+  <title>Fizcal: know where it went, and who owes you</title>
+  <meta name="description" content="Fizcal sorts your bank statements, splits the bill, shares costs with your mates and keeps your receipts for tax time. Free on iPhone, with no account and no bank login.">
+  <meta name="theme-color" content="#0b7f69">
   <link rel="canonical" href="https://lunapps.netlify.app/spendwell/">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <meta name="apple-itunes-app" content="app-id=6842816655">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Fizcal — Budget, splits and tax time">
-  <meta property="og:description" content="Your budget, your shared bills and your receipts, together on your iPhone. No account, no bank login.">
+  <meta property="og:title" content="Fizcal: know where it went, and who owes you">
+  <meta property="og:description" content="Your statements, shared costs, bills and receipts in one free iPhone app. No account, no bank login.">
   <meta property="og:url" content="https://lunapps.netlify.app/spendwell/">
   <meta property="og:image" content="https://lunapps.netlify.app/spendwell/img/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -28,332 +28,275 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="head" data-head>
-    <div class="frame head__in">
-      <a class="mark" href="#top">Fizcal</a>
-      <nav aria-label="Sections">
-        <ul class="head__nav">
-          <li><a href="#split">Split</a></li>
-          <li><a href="#budget">Budget</a></li>
-          <li><a href="#tax">Tax time</a></li>
-          <li><a href="#privacy">Privacy</a></li>
-        </ul>
-      </nav>
-      <a class="head__cta link" href="https://apps.apple.com/app/id6842816655">Download <span aria-hidden="true">↗</span></a>
-    </div>
-    <i class="head__read" aria-hidden="true"></i>
-  </header>
-
   <main id="main">
-    <section class="intro" id="top" aria-labelledby="title">
-      <div class="frame grid">
-        <p class="intro__kicker" data-rise>Fizcal for iPhone, formerly Spendwell</p>
-        <h1 id="title" class="intro__title"><span class="line"><span>Your money,</span></span> <span class="line"><span>in order.</span></span></h1>
-        <div class="intro__lede" data-rise style="--d:3">
-          <p>Fizcal brings your budget, your shared bills and your receipts into one quiet app. There's no account and no bank login, and nothing leaves your iPhone.</p>
-          <a class="link link--strong" href="https://apps.apple.com/app/id6842816655">Download on the App Store <span aria-hidden="true">↗</span></a>
+    <!-- The three phones climb the way the icon's bars do, with the fizz coming off the tallest. -->
+    <section class="hero" id="top" aria-labelledby="title">
+      <header class="head frame">
+        <a class="mark" href="#top"><img src="icon.png" width="34" height="34" alt="">Fizcal</a>
+        <nav class="head__nav" aria-label="More">
+          <a href="#private">Privacy</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </header>
+      <div class="frame hero__in">
+        <div class="hero__words">
+          <h1 id="title"><span>Know where it went. </span><span>Know who owes you.</span></h1>
+          <p>Fizcal sorts your bank statements, splits the bill and keeps your receipts. It's one free iPhone app, with no account and no bank login.</p>
+          <a class="get get--light" href="https://apps.apple.com/app/id6842816655">Get Fizcal on the App Store</a>
+          <small>iPhone with iOS 26 or later. Formerly Spendwell.</small>
         </div>
-        <dl class="intro__facts" data-stagger style="--d:4">
-          <div><dt>Price</dt><dd>Free</dd></div>
-          <div><dt>Requires</dt><dd>iPhone, iOS 26</dd></div>
-          <div><dt>Data collected</dt><dd>None</dd></div>
-        </dl>
-      </div>
-
-      <div class="frame">
-        <figure class="stage stage--hero fan">
-          <span class="device"><span class="glass"><img class="screen" src="img/split.jpg" width="644" height="1400" alt="Splitting a dinner bill by item between three people."><i class="island" aria-hidden="true"></i></span></span>
-          <span class="device device--open device--lead"><span class="glass"><img class="screen" src="img/duo-open.jpg" width="1004" height="1427" alt="The Money tab on iPhone Duo, unfolded: November's spending, income, what's left over and where it went." fetchpriority="high"></span></span>
-          <span class="device"><span class="glass"><img class="screen" src="img/receipt.jpg" width="644" height="1400" alt="A receipt matched to its line on the bank statement."><i class="island" aria-hidden="true"></i></span></span>
-        </figure>
+        <div class="bars">
+          <span class="phone bars__a"><img src="img/receipt.webp" width="660" height="1435" alt="A receipt in Fizcal, matched to its payment." fetchpriority="high"></span>
+          <span class="phone bars__b"><img src="img/shared.webp" width="660" height="1435" alt="A shared list called Our place, showing who pays whom." fetchpriority="high"></span>
+          <span class="phone bars__c"><img src="img/money.webp" width="660" height="1435" alt="The Money page: what was spent in November, what came in and what's left." fetchpriority="high"></span>
+          <span class="fizz" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        </div>
       </div>
     </section>
 
-    <section class="index" aria-label="What Fizcal does">
+    <!-- Split -->
+    <section class="part" id="split" data-tab aria-labelledby="split-title">
+      <div class="frame split">
+        <div class="split__words">
+          <h2 id="split-title">Split it by who had what.</h2>
+          <p class="lede">Scan the receipt, then tap who had each thing. Shared plates, surcharges and tips work themselves out.</p>
+          <p class="try">Try it: tap the faces on the bill.</p>
+          <ul class="points">
+            <li><b>Checked against the receipt.</b> If the items and the total don't match, you'll see by how much.</li>
+            <li><b>Ready for the group chat.</b> Send who owes what as a picture or as words. Your friends don't need the app.</li>
+            <li><b>Ticked off for you.</b> When a friend's payment shows up on your statement, their part is marked as paid.</li>
+          </ul>
+        </div>
+        <div class="bill" data-bill>
+          <div class="slip"><div class="paper">
+            <p class="paper__shop">LUIGI'S TRATTORIA</p>
+            <p class="paper__sub">Tax invoice, 21/11/2026</p>
+            <ul class="bill__items">
+              <li data-cents="2400" data-who="s"><span>Margherita Pizza</span><span class="bill__faces"></span><b>24.00</b></li>
+              <li data-cents="950" data-who="msp"><span>Garlic Bread</span><span class="bill__faces"></span><b>9.50</b></li>
+              <li data-cents="2200" data-who="s"><span>2 Peroni</span><span class="bill__faces"></span><b>22.00</b></li>
+              <li data-cents="1900" data-who="p"><span>Caesar Salad</span><span class="bill__faces"></span><b>19.00</b></li>
+              <li data-cents="1400" data-who="m"><span>Tiramisu</span><span class="bill__faces"></span><b>14.00</b></li>
+              <li data-cents="800" data-who="p"><span>Sparkling Water</span><span class="bill__faces"></span><b>8.00</b></li>
+            </ul>
+            <p class="paper__row"><span>Weekend surcharge 10%</span><b>9.65</b></p>
+            <p class="paper__row paper__total"><span>TOTAL</span><b>106.15</b></p>
+          </div></div>
+          <div class="owes" aria-live="polite">
+            <p class="owes__left" data-left></p>
+            <div class="owes__strip" aria-hidden="true"><i class="m" style="flex-grow:1889"></i><i class="s" style="flex-grow:5409"></i><i class="p" style="flex-grow:3317"></i><i class="none" style="flex-grow:0"></i></div>
+            <dl>
+              <div><dt><i class="dot m">M</i>Me</dt><dd data-owes="m">$18.89</dd></div>
+              <div><dt><i class="dot s">S</i>Sam</dt><dd data-owes="s">$54.09</dd></div>
+              <div><dt><i class="dot p">P</i>Priya</dt><dd data-owes="p">$33.17</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shared -->
+    <section class="part part--mint" id="shared" data-tab aria-labelledby="shared-title">
       <div class="frame">
-        <ol class="index__list" data-stagger>
-          <li><a href="#split"><span class="num">01</span><b>Split</b><span>Share a bill by what each person actually had.</span></a></li>
-          <li><a href="#budget"><span class="num">02</span><b>Budget</b><span>See where every dollar goes, from your own statements.</span></a></li>
-          <li><a href="#tax"><span class="num">03</span><b>Tax time</b><span>Work expenses kept, matched, and ready for your tax agent.</span></a></li>
+        <div class="shared__top">
+          <h2 id="shared-title">One list for the whole house.</h2>
+          <p class="lede">Everyone adds what they buy, and Fizcal works out who pays whom. It's just as handy for a couple or a trip away.</p>
+        </div>
+        <div class="shared">
+          <div class="pick">
+            <h3>Pick your character</h3>
+            <p>No photo? No worries. Everyone gets one of these, and can change it.</p>
+            <div class="pick__grid" role="group" aria-label="Characters">
+              <button type="button" aria-pressed="true" aria-label="Short hair" data-face="shortHair"><img src="img/mates/shortHair.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Hair in a bun" data-face="bun"><img src="img/mates/bun.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Curly hair" data-face="curls"><img src="img/mates/curls.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Beard" data-face="beard"><img src="img/mates/beard.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Long wavy hair" data-face="longWaves"><img src="img/mates/longWaves.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Headscarf" data-face="headscarf"><img src="img/mates/headscarf.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Bald" data-face="bald"><img src="img/mates/bald.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Silver hair and glasses" data-face="silver"><img src="img/mates/silver.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Beanie" data-face="beanie"><img src="img/mates/beanie.svg" alt="" width="64" height="64"></button>
+              <button type="button" aria-pressed="false" aria-label="Ponytail" data-face="ponytail"><img src="img/mates/ponytail.svg" alt="" width="64" height="64"></button>
+            </div>
+          </div>
+          <div class="list" data-list>
+            <div class="list__card list__sum">
+              <p><span data-owed-words>You're owed</span><b data-owed>$22.00</b></p>
+              <span class="list__faces"><img data-you src="img/mates/shortHair.svg" alt="You" width="40" height="40"><img src="img/mates/glasses.svg" alt="Sam" width="40" height="40"><img src="img/mates/bob.svg" alt="Priya" width="40" height="40"></span>
+              <ul>
+                <li><img src="img/mates/bob.svg" alt="" width="34" height="34"><span>Priya pays you</span><b data-pays-you>$22.00</b></li>
+                <li><img src="img/mates/bob.svg" alt="" width="34" height="34"><span>Priya pays Sam</span><b data-pays-sam>$7.00</b></li>
+              </ul>
+            </div>
+            <ul class="list__card list__rows" data-rows>
+              <li><img src="img/mates/glasses.svg" alt="" width="38" height="38"><span>Groceries<small>Sam paid</small></span><b>$60.00<small>your share $20.00</small></b></li>
+              <li><img src="img/mates/bob.svg" alt="" width="38" height="38"><span>Cleaning things<small>Priya paid</small></span><b>$24.00<small>your share $8.00</small></b></li>
+              <li><img data-you src="img/mates/shortHair.svg" alt="" width="38" height="38"><span>Internet, every month<small>You paid</small></span><b>$75.00<small>your share $25.00</small></b></li>
+            </ul>
+            <button type="button" class="soft" data-add>Sam buys toilet paper, $9.00</button>
+          </div>
+          <span class="phone shared__phone"><img src="img/mates.webp" width="660" height="1435" alt="The Mates page: Send invite, and who's in the list." loading="lazy" decoding="async"></span>
+        </div>
+        <ul class="points points--row">
+          <li><b>Invite with a link.</b> Send it in any chat. Your mate taps it, picks a name and they're in.</li>
+          <li><b>Not everyone has an iPhone.</b> Add a mate by name and put their costs in for them.</li>
+          <li><b>Fair, not just equal.</b> Set different amounts, leave someone out, or make the rent repeat every month.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Money -->
+    <section class="part" id="money" data-tab aria-labelledby="money-title">
+      <div class="frame">
+        <div class="money__top">
+          <h2 id="money-title">Your bank's mess, made readable.</h2>
+          <p class="lede">Download a statement from your internet banking and add it. Fizcal reads it on your iPhone, checks it against your balance and sorts every line. It never asks for your bank login.</p>
+        </div>
+        <figure class="tidy" data-tidy>
+          <ol>
+            <li><code>17/11/2026,3250.00,"SALARY ACME PTY LTD"</code><span class="tidy__to"><i class="cat c-in"></i><span>Acme<small>Pay</small></span><b class="in">+$3,250.00</b></span></li>
+            <li><code>18/11/2026,-148.20,"BPAY ORIGIN ENERGY 123456"</code><span class="tidy__to"><i class="cat c-bills"></i><span>Origin Energy<small>Bills</small></span><b>$148.20</b></span></li>
+            <li class="is-out"><code>19/11/2026,-500.00,"TRANSFER TO SAVINGS 000000"</code><span class="tidy__to"><i class="cat c-move"></i><span>Your savings<small>Moved, not spent</small></span><b>$500.00</b></span></li>
+            <li><code>20/11/2026,-32.90,"UBER *EATS HELP.UBER.COM"</code><span class="tidy__to"><i class="cat c-eat"></i><span>Uber Eats<small>Eating out</small></span><b>$32.90</b></span></li>
+            <li><code>21/11/2026,-84.35,"VISA PURCHASE WOOLWORTHS 1234 SYDNEY NS AUS"</code><span class="tidy__to"><i class="cat c-groc"></i><span>Woolworths<small>Groceries</small></span><b>$84.35</b></span></li>
+          </ol>
+          <figcaption>A made-up statement, and how Fizcal shows it. CSV and PDF both work, and you can add several at once.</figcaption>
+        </figure>
+        <p class="banks">Knows the CSV downloads of <b>CommBank</b>, <b>Westpac</b>, <b>NAB</b>, <b>ANZ</b>, <b>Macquarie</b>, <b>ING</b> and <b>Up</b>, and reads PDF statements for everyday accounts, credit cards and loans.</p>
+      </div>
+      <div class="shelf" tabindex="0" role="group" aria-label="Screens from Money">
+        <figure><span class="phone"><img src="img/months.webp" width="660" height="1435" alt="December's spending in one bar, with the last five months beside the usual month." loading="lazy" decoding="async"></span><figcaption><b>This month against your usual.</b> One bar for what's spent and what's left.</figcaption></figure>
+        <figure><span class="phone"><img src="img/where.webp" width="660" height="1435" alt="Spending by category, with what's left of the groceries budget." loading="lazy" decoding="async"></span><figcaption><b>Where it went.</b> Set a budget for any category and get a quiet note if it goes over.</figcaption></figure>
+        <figure><span class="phone"><img src="img/money-shared.webp" width="660" height="1435" alt="Shared costs in Money, with only your share counted." loading="lazy" decoding="async"></span><figcaption><b>Only your share.</b> Costs you split with mates count as what they cost you.</figcaption></figure>
+        <figure class="wipe" data-wipe><span class="phone"><img src="img/year.webp" width="660" height="1435" alt="The year in review, in light mode." loading="lazy" decoding="async"><img class="wipe__dark" src="img/year-dark.webp" width="660" height="1435" alt="The same page in dark mode." loading="lazy" decoding="async"><input type="range" min="0" max="100" value="50" aria-label="Slide between light and dark"></span><figcaption><b>Your whole year, light or dark.</b> Drag across the screen to see both.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- Receipts -->
+    <section class="part part--deep" id="receipts" data-tab aria-labelledby="receipts-title">
+      <div class="frame receipts">
+        <span class="phone receipts__a"><img src="img/receipts.webp" width="660" height="1435" alt="The Receipts page." loading="lazy" decoding="async"></span>
+        <span class="phone receipts__b"><img src="img/tax.webp" width="660" height="1435" alt="Tax time: the financial year's work expenses." loading="lazy" decoding="async"></span>
+        <div class="receipts__words">
+          <h2 id="receipts-title">Snap the receipt. <span class="keep">It finds</span> the payment.</h2>
+          <p class="lede">Take a photo or save an emailed invoice. Fizcal reads it on your iPhone and matches it to the payment on your statement.</p>
+          <ul class="points">
+            <li><b>Ready for 30 June.</b> Mark what was for work, even if only partly, and give your tax agent one PDF with every receipt in it.</li>
+            <li><b>Take it back in time.</b> Set the last day for a return, or when a warranty ends, and get a reminder before it.</li>
+            <li><b>Out of your pocket in seconds.</b> Ask Siri to add a receipt, or put the button in Control Centre.</li>
+          </ul>
+          <p class="fine">Marking something as work doesn't mean you can claim it. Your tax agent or the ATO can tell you what you can.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How they join up. A real order, so it's numbered. -->
+    <section class="part once" aria-labelledby="once-title">
+      <div class="frame">
+        <h2 id="once-title">Add it once. It counts everywhere.</h2>
+        <ol class="once__steps">
+          <li>
+            <div class="ui"><p class="ui__row"><span>Internet<small>On your statement</small></span><b>$75.00</b></p><span class="ui__btn">Add to a shared list</span></div>
+            <p>You pay the internet bill. Put it in your list straight from your statement.</p>
+          </li>
+          <li>
+            <div class="ui"><div class="thirds" aria-hidden="true"><i>$25</i><i>$25</i><i>$25</i></div><p class="ui__row"><span>In Our place<small>$25.00 of it is yours</small></span><b class="ok" aria-hidden="true"></b></p></div>
+            <p>Your mates see it and their part of it. Money now counts $25 as yours, not $75.</p>
+          </li>
+          <li>
+            <div class="ui"><p class="ui__row"><img src="img/mates/bob.svg" alt="" width="38" height="38"><span>Priya paid you $25.00<small>Is it for this?</small></span></p><span class="ui__btn ui__btn--on">Yes, settle it</span></div>
+            <p>Priya's payment turns up on your next statement. Say yes, and you're square.</p>
+          </li>
         </ol>
       </div>
     </section>
 
-    <!-- 01 Split -->
-    <section class="chapter" id="split" aria-labelledby="split-title">
-      <div class="frame grid">
-        <p class="chapter__label"><span class="num">01</span> Split</p>
-        <div class="chapter__body">
-          <h2 id="split-title" class="fade">Split by what each person had.</h2>
-          <p class="lede fade">Scan the receipt and tap who had what. Shared plates are split between the people who shared them, and tips, surcharges and discounts follow what each person ordered. When a friend pays you back, the bill ticks itself off.</p>
-        </div>
-
-        <div class="film" data-film data-scene="3">
-          <ol class="film__steps">
-            <li><button type="button" class="film__step" data-go="0"><span class="num">1</span><b>Scan the receipt</b><span>Take a photo of the bill. The items and prices are read on your iPhone.</span><i class="film__bar"></i></button></li>
-            <li><button type="button" class="film__step" data-go="1"><span class="num">2</span><b>Check what was read</b><span>Every item and price, checked against the receipt's total.</span><i class="film__bar"></i></button></li>
-            <li><button type="button" class="film__step" data-go="2"><span class="num">3</span><b>Tap who had what</b><span>A shared plate is split between only the people who had it.</span><i class="film__bar"></i></button></li>
-            <li><button type="button" class="film__step is-on" data-go="3"><span class="num">4</span><b>Send who owes what</b><span>The surcharge follows what each person had. Send it to the group chat.</span><i class="film__bar"></i></button></li>
-          </ol>
-          <figure class="film__stage">
-            <div class="phone" role="img" aria-label="Fizcal scanning a dinner receipt, splitting it between Me, Sam and Priya, and showing who owes what: Me $18.89, Sam $54.09, Priya $33.17.">
-              <div class="ph-status" aria-hidden="true"><span>09:41</span><i></i></div>
-
-              <div class="sc sc--scan" aria-hidden="true">
-                <p class="scan__hint">Scanning…</p>
-                <div class="paper">
-                  <p class="paper__shop">LUIGI'S TRATTORIA</p>
-                  <p>12 Sample St, Example</p>
-                  <p>TAX INVOICE &nbsp;21/11/2026</p>
-                  <hr>
-                  <p><span>Margherita Pizza</span><span>24.00</span></p>
-                  <p><span>Garlic Bread</span><span>9.50</span></p>
-                  <p><span>2 Peroni @ 11.00</span><span>22.00</span></p>
-                  <p><span>Caesar Salad</span><span>19.00</span></p>
-                  <p><span>Tiramisu</span><span>14.00</span></p>
-                  <p><span>Sparkling Water</span><span>8.00</span></p>
-                  <hr>
-                  <p><span>Weekend surcharge 10%</span><span>9.65</span></p>
-                  <p class="paper__total"><span>TOTAL</span><span>106.15</span></p>
-                  <i class="scanline"></i>
-                </div>
-                <i class="corners"></i>
-                <i class="shutter"></i>
-              </div>
-
-              <div class="sc sc--bill" aria-hidden="true">
-                <div class="app-nav"><i class="ic ic--back"></i><b>Luigi's Trattoria</b><i class="ic ic--more"></i></div>
-                <p class="app-cap">Who's splitting?</p>
-                <div class="people"><span><i class="av av--m">M</i>Me</span><span><i class="av av--s">S</i>Sam</span><span><i class="av av--p">P</i>Priya</span></div>
-                <p class="app-read"><i class="ok"></i>Read from the receipt. Adds up to $106.15.</p>
-                <p class="app-cap">Items</p>
-                <ul class="app-card items">
-                  <li style="--r:0"><span class="it">Margherita Pizza</span><span class="who"><i class="av av--s" style="--a:0">S</i></span><span class="pr">$24.00</span></li>
-                  <li style="--r:1"><span class="it">Garlic Bread<small>Shared by everyone</small></span><span class="who"><i class="av av--m" style="--a:1">M</i><i class="av av--s" style="--a:2">S</i><i class="av av--p" style="--a:3">P</i></span><span class="pr">$9.50</span></li>
-                  <li style="--r:2"><span class="it">Peroni<small>2 × $11.00</small></span><span class="who"><i class="av av--s" style="--a:4">S</i></span><span class="pr">$22.00</span></li>
-                  <li style="--r:3"><span class="it">Caesar Salad</span><span class="who"><i class="av av--p" style="--a:5">P</i></span><span class="pr">$19.00</span></li>
-                  <li style="--r:4"><span class="it">Tiramisu</span><span class="who"><i class="av av--m" style="--a:6">M</i></span><span class="pr">$14.00</span></li>
-                  <li style="--r:5"><span class="it">Sparkling Water</span><span class="who"><i class="av av--p" style="--a:7">P</i></span><span class="pr">$8.00</span></li>
-                </ul>
-                <p class="app-cap">Extras</p>
-                <div class="app-card extra"><span>Weekend Surcharge 10%</span><span class="pr">$9.65</span></div>
-                <i class="tap"></i>
-                <div class="app-cta">Who owes what</div>
-              </div>
-
-              <div class="sc sc--owes" aria-hidden="true">
-                <div class="sheet">
-                  <i class="grab"></i>
-                  <b class="sheet__title">Who owes what</b>
-                  <p class="sheet__sub">Luigi's Trattoria · paid by Me</p>
-                  <ul class="app-card owes">
-                    <li><i class="av av--m">M</i><span>Me</span><b data-to="1889">$18.89</b></li>
-                    <li><i class="av av--s">S</i><span>Sam</span><b data-to="5409">$54.09</b></li>
-                    <li><i class="av av--p">P</i><span>Priya</span><b data-to="3317">$33.17</b></li>
-                  </ul>
-                  <p class="sheet__total"><span>Bill total</span><span>$106.15</span></p>
-                  <div class="app-cta app-cta--send">Send to the group chat</div>
-                </div>
-              </div>
-            </div>
-          </figure>
-        </div>
-
-        <dl class="spec" data-stagger>
-          <div><dt>Scan</dt><dd>Take a photo of the receipt and the items are read for you, on your iPhone.</dd></div>
-          <div><dt>Shared plates</dt><dd>Split evenly between only the people who shared them.</dd></div>
-          <div><dt>Extras</dt><dd>Tips, surcharges and discounts, in proportion to what each person had.</dd></div>
-          <div><dt>Trips</dt><dd>Put a weekend's bills together and everyone settles up once.</dd></div>
-          <div><dt>Paid back</dt><dd>Ticked off when the repayment shows on your statement.</dd></div>
+    <!-- The rest -->
+    <section class="part rest" aria-labelledby="rest-title">
+      <div class="frame rest__in">
+        <figure class="duo"><img src="img/duo.webp" width="1004" height="1427" alt="Money open on an iPhone Duo, using the whole inner screen." loading="lazy" decoding="async"></figure>
+        <div>
+        <h2 id="rest-title">And the bits you'd forget.</h2>
+        <dl class="rest__grid">
+          <div><dt>Bills coming up</dt><dd>A reminder the day before one comes out.</dd></div>
+          <div><dt>Free trials</dt><dd>A nudge two days before it starts charging.</dd></div>
+          <div><dt>Price rises</dt><dd>See when a monthly charge goes up.</dd></div>
+          <div><dt>Buy now, pay later</dt><dd>Afterpay and Klarna, with what's still to come.</dd></div>
+          <div><dt>Goals and loans</dt><dd>What you've saved, and what's left to pay off.</dd></div>
+          <div><dt>Weekends away</dt><dd>Keep a trip's bills together and settle up once.</dd></div>
+          <div><dt>Face ID</dt><dd>Hide your amounts until you unlock them.</dd></div>
+          <div><dt>Home Screen widget</dt><dd>This month's spending at a glance.</dd></div>
+          <div><dt>iPhone Duo</dt><dd>Opens out to use the whole screen.</dd></div>
+          <div><dt>Backups</dt><dd>Kept in your own iCloud Drive, by themselves.</dd></div>
         </dl>
-      </div>
-    </section>
-
-    <!-- 02 Budget -->
-    <section class="chapter" id="budget" aria-labelledby="budget-title">
-      <div class="frame grid">
-        <p class="chapter__label"><span class="num">02</span> Budget</p>
-        <div class="chapter__body">
-          <h2 id="budget-title" class="fade">See where every dollar goes.</h2>
-          <p class="lede fade">Download a statement from your internet banking and add it. Fizcal reads it on your iPhone, checks every line against the balance, and sorts each one into a category, so the month makes sense at a glance. It never asks for your bank login.</p>
         </div>
-
-        <figure class="importer" data-importer>
-          <div class="importer__head">
-            <span class="importer__file">November statement <small>CSV or PDF</small></span>
-            <span class="importer__status"><span class="s1">Reading 6 lines…</span><span class="s2">6 lines read. 1 transfer left out.</span></span>
-          </div>
-          <p class="importer__cols" aria-hidden="true"><span><small>Before</small>Your bank's file</span><span><small>After</small>In Fizcal</span></p>
-          <ol class="importer__rows">
-            <li style="--i:0"><code>17/11/2026,3250.00,"SALARY ACME PTY LTD"</code><span class="clean"><b>Acme</b><em class="cat cat--pay">Pay</em><span class="amt amt--in">+$3,250.00</span></span></li>
-            <li style="--i:1"><code>18/11/2026,-148.20,"BPAY ORIGIN ENERGY 123456"</code><span class="clean"><b>Origin Energy</b><em class="cat cat--bills">Bills</em><span class="amt">−$148.20</span></span></li>
-            <li style="--i:2" class="is-transfer"><code>19/11/2026,-500.00,"TRANSFER TO SAVINGS 000000"</code><span class="clean"><b>Your savings</b><em class="cat">Transfer, left out</em><span class="amt">−$500.00</span></span></li>
-            <li style="--i:3"><code>19/11/2026,-22.99,"NETFLIX.COM MELBOURNE AUS"</code><span class="clean"><b>Netflix</b><em class="cat cat--fun">Entertainment</em><span class="amt">−$22.99</span></span></li>
-            <li style="--i:4"><code>20/11/2026,-32.90,"UBER *EATS HELP.UBER.COM"</code><span class="clean"><b>Uber Eats</b><em class="cat cat--eat">Eating out</em><span class="amt">−$32.90</span></span></li>
-            <li style="--i:5"><code>21/11/2026,-84.35,"VISA PURCHASE WOOLWORTHS 1234 SYDNEY NS AUS"</code><span class="clean"><b>Woolworths</b><em class="cat cat--groc">Groceries</em><span class="amt">−$84.35</span></span></li>
-          </ol>
-          <p class="importer__check"><i class="ok" aria-hidden="true"></i><span>Every line checks out against the running balance, from $1,906.12 to $4,367.68.</span></p>
-          <figcaption>A sample statement and how Fizcal reads it. Shown here as a CSV download; PDF statements work too.</figcaption>
-        </figure>
-
-        <p class="banks fade">Knows the CSV downloads of <b>CommBank</b>, <b>Westpac</b>, <b>NAB</b>, <b>ANZ</b>, <b>Macquarie</b>, <b>ING</b> and <b>Up</b>, and reads PDF statements too, from everyday accounts to credit cards and loans.</p>
-
-        <figure class="stage stage--pair fade">
-          <span class="device"><span class="glass"><img class="screen" src="img/where.jpg" width="644" height="1400" alt="Where it went: spending by category, with Groceries over its budget." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
-          <span class="device"><span class="glass"><img class="screen" src="img/year.jpg" width="644" height="1400" alt="Your 2026: the year's spending, biggest months and categories." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
-          <figcaption>Where it went, and the year in review.</figcaption>
-        </figure>
-
-        <dl class="spec" data-stagger>
-          <div><dt>Checked, line by line</dt><dd>Each line is checked against the running balance and the statement's own totals, so a missing line shows up rather than hiding.</dd></div>
-          <div><dt>Transfers</dt><dd>Money moved between your own accounts is found and left out of your spending.</dd></div>
-          <div><dt>Budgets</dt><dd>For any category, with what's left shown as you go and a quiet note if it goes over.</dd></div>
-          <div><dt>Monthly charges</dt><dd>Rent, phone plans and subscriptions are found for you, with a heads-up when one goes up in price.</dd></div>
-          <div><dt>Bill reminders</dt><dd>A notification the day before a bill comes out, so there's time to top up the account.</dd></div>
-          <div><dt>Buy now, pay later</dt><dd>Afterpay and Klarna plans, with the instalments still to come.</dd></div>
-          <div><dt>Matched for you</dt><dd>Receipts find their payment, and when a friend pays you back, their part of the bill ticks itself off.</dd></div>
-          <div><dt>Goals and loans</dt><dd>Savings goals followed by an account's balance, and loans with what's still owed.</dd></div>
-          <div><dt>Your year</dt><dd>Your biggest months, your average month and where it all went.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- 03 Tax time -->
-    <section class="chapter" id="tax" aria-labelledby="tax-title">
-      <div class="frame grid">
-        <p class="chapter__label"><span class="num">03</span> Tax time</p>
-        <div class="chapter__body">
-          <h2 id="tax-title" class="fade">Work expenses, ready by 30 June.</h2>
-          <p class="lede fade">Photograph a receipt or save an emailed invoice. Fizcal reads it on your iPhone, finds the payment on your statement, and keeps it with the financial year it belongs to. Mark what was for work, and at tax time give your agent a spreadsheet and a PDF of every receipt.</p>
-        </div>
-
-        <figure class="taxflow" data-taxflow>
-          <div class="tf tf--a">
-            <p class="tf__cap"><span class="num">1</span>Keep the receipt</p>
-            <div class="tf__card paper paper--sm">
-              <p class="paper__shop">OFFICEWORKS</p>
-              <p>TAX INVOICE &nbsp;20/11/2026</p>
-              <hr>
-              <p><span>Monitor Arm</span><span>64.50</span></p>
-              <p><span>A4 Notebooks 3pk</span><span>24.50</span></p>
-              <hr>
-              <p class="paper__total"><span>TOTAL</span><span>89.00</span></p>
-            </div>
-            <p class="tf__note">A photo, a scan or an emailed invoice, read on your iPhone.</p>
-          </div>
-          <i class="tf__link" aria-hidden="true"></i>
-          <div class="tf tf--b">
-            <p class="tf__cap"><span class="num">2</span>Matched to the statement</p>
-            <div class="tf__card">
-              <p class="tf__line"><span>OFFICEWORKS 0345 SYDNEY<small>Mon 23 Nov · Everyday account</small></span><b>−$89.00</b></p>
-              <p class="tf__badge"><i class="ok" aria-hidden="true"></i>Receipt matched</p>
-              <p class="tf__toggle"><span>Work expense</span><i class="switch" aria-hidden="true"></i></p>
-            </div>
-            <p class="tf__note">Found by amount and date, even when the payment goes through days later.</p>
-          </div>
-          <i class="tf__link" aria-hidden="true"></i>
-          <div class="tf tf--c">
-            <p class="tf__cap"><span class="num">3</span>Ready at tax time</p>
-            <div class="tf__card">
-              <p class="tf__title">Work expenses<small>1 July 2026 to 30 June 2027</small></p>
-              <p class="tf__total" data-total-from="119560" data-total-to="128460">$1,284.60</p>
-              <p class="tf__row"><span>Marked</span><span data-marked-from="16" data-marked-to="17">17</span></p>
-              <p class="tf__row"><span>Paid in cash</span><span>2</span></p>
-              <p class="tf__warn">1 has no receipt kept</p>
-              <p class="tf__share"><span>Spreadsheet</span><span>Receipts PDF</span></p>
-            </div>
-            <p class="tf__note">A spreadsheet and a PDF of every receipt, for your tax agent.</p>
-          </div>
-          <figcaption class="sr">A receipt from Officeworks for $89.00 is matched to its payment on the statement, marked as a work expense, and added to the financial year's work expenses, now $1,284.60.</figcaption>
-        </figure>
-
-        <figure class="stage stage--pair fade">
-          <span class="device"><span class="glass"><img class="screen" src="img/receipt.jpg" width="644" height="1400" alt="A Bunnings receipt matched to its line on the statement." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
-          <span class="device"><span class="glass"><img class="screen" src="img/tax.jpg" width="644" height="1400" alt="Tax time: the year's work expenses, ready to share." loading="lazy" decoding="async"><i class="island" aria-hidden="true"></i></span></span>
-          <figcaption>A matched receipt, and tax time.</figcaption>
-        </figure>
-
-        <dl class="spec" data-stagger>
-          <div><dt>Any receipt</dt><dd>A photo, a scan, or an invoice that came by email as a PDF. It's read on your iPhone; nothing is uploaded.</dd></div>
-          <div><dt>Matched</dt><dd>Paired with its payment by amount and date, and by the shop's name when there's more than one.</dd></div>
-          <div><dt>Financial year</dt><dd>Kept by the Australian financial year, 1 July to 30 June.</dd></div>
-          <div><dt>Paid in cash</dt><dd>Counted from the receipt, since no statement will have it.</dd></div>
-          <div><dt>Missing receipts</dt><dd>Work expenses without a receipt are pointed out, since the ATO asks for one as proof.</dd></div>
-          <div><dt>For your tax agent</dt><dd>A spreadsheet of the date, shop, amount and account for each expense, and a PDF with a page for every receipt.</dd></div>
-          <div><dt>Backup</dt><dd>Receipts are saved to your own iCloud Drive.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- Also -->
-    <section class="chapter chapter--also" aria-labelledby="also-title">
-      <div class="frame grid">
-        <p class="chapter__label">Also</p>
-        <div class="chapter__body">
-          <h2 id="also-title" class="fade">The small things, done properly.</h2>
-        </div>
-        <ul class="also" data-stagger>
-          <li><b>Statement reminder</b><span>A monthly nudge to add your new statements.</span></li>
-          <li><b>Search</b><span>Find any payment by the shop, the category or the amount.</span></li>
-          <li><b>Monthly recap</b><span>A short look back once a month's statements are in.</span></li>
-          <li><b>Widget</b><span>This month's spending on your Home Screen.</span></li>
-          <li><b>Face ID</b><span>Lock the Money tab, and amounts stay hidden until you unlock it.</span></li>
-          <li><b>No setup</b><span>No account to make and no bank to connect. Open it and start.</span></li>
-        </ul>
       </div>
     </section>
 
     <!-- Privacy -->
-    <section class="chapter chapter--privacy" id="privacy" aria-labelledby="privacy-title">
-      <div class="frame grid">
-        <p class="chapter__label">Privacy</p>
-        <div class="chapter__body">
-          <h2 id="privacy-title" class="fade">Nothing leaves your iPhone.</h2>
-          <p class="lede fade">Fizcal has no account and no server, and it never asks for your bank login. Your statements, bills and receipts are read on your iPhone and stay there.</p>
-        </div>
-        <dl class="facts" data-stagger data-roll>
-          <div><dt>0</dt><dd>Accounts to create</dd></div>
-          <div><dt>0</dt><dd>Bank logins asked for</dd></div>
-          <div><dt>0</dt><dd>Requests sent to us</dd></div>
-          <div><dt>1</dt><dd>Backup, in your own iCloud&nbsp;Drive</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="chapter" aria-labelledby="faq-title">
-      <div class="frame grid">
-        <p class="chapter__label">Questions</p>
-        <div class="chapter__body">
-          <h2 id="faq-title" class="fade">Good to know.</h2>
-        </div>
-        <dl class="qa" data-stagger>
-          <div><dt>Does it connect to my bank?</dt><dd>No. Download a statement from your internet banking as a CSV or PDF and add it to Fizcal. It never asks for your bank login.</dd></div>
-          <div><dt>Which banks does it work with?</dt><dd>Any bank that lets you download a statement. It knows the CSV downloads of CommBank, Westpac, NAB, ANZ, Macquarie, ING and Up, and reads PDF statements too.</dd></div>
-          <div><dt>What does it cost?</dt><dd>Fizcal is free.</dd></div>
-          <div><dt>Where is my data kept?</dt><dd>On your iPhone. Receipts are also backed up to your own iCloud Drive, so they come back on a new phone. Nothing is sent to us.</dd></div>
-          <div><dt>Can it help at tax time?</dt><dd>Mark your work receipts and share them as a spreadsheet and a PDF. Your tax agent or the ATO can tell you what you can claim.</dd></div>
-          <div><dt>Do friends need the app to split a bill?</dt><dd>No. Only you need Fizcal. Send them what they owe however you like.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="close" aria-labelledby="close-title">
+    <section class="part private" id="private" aria-labelledby="private-title">
       <div class="frame">
-        <h2 id="close-title" class="close__title" data-words><span class="line"><span>Spend</span></span> <span class="line"><span>well.</span></span></h2>
-        <p class="fade"><a class="link link--strong" href="https://apps.apple.com/app/id6842816655">Download Fizcal on the App Store <span aria-hidden="true">↗</span></a></p>
+        <h2 id="private-title">Private, until you decide to share.</h2>
+        <div class="private__cols">
+          <div><h3>Stays with you</h3><p>Your statements, bills, budgets and receipts are read on your iPhone and kept there, with a backup in your own iCloud Drive.</p></div>
+          <div><h3>Goes to your mates</h3><p>Only a list you choose to share: what's in it, the receipts you add to it, and your name and picture. It travels through Apple's iCloud to the people in that list.</p></div>
+          <div><h3>Comes to us</h3><p class="nothing">Nothing.</p><p>There's no account and no tracking, and we never ask for your bank login.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions -->
+    <section class="part ask" aria-labelledby="ask-title">
+      <div class="frame ask__in">
+        <h2 id="ask-title">Questions</h2>
+        <div>
+          <details><summary>Does it connect to my bank?</summary><p>No. You download a statement from your internet banking, as a CSV or PDF, and add it to Fizcal.</p></details>
+          <details><summary>Do my mates need the app?</summary><p>Not to split a bill: you just send them what they owe. For a shared list, anyone with an iPhone can join from your link, and you can add everyone else by name.</p></details>
+          <details><summary>Can my mates see my statements?</summary><p>No. They only see what's in the list you share with them. Everything in Money stays with you.</p></details>
+          <details><summary>What does it cost?</summary><p>Nothing. There are no ads, no subscription and nothing to buy in the app.</p></details>
+          <details><summary>What if I get a new iPhone?</summary><p>Your receipts, statements, bills and budgets are backed up to your own iCloud Drive, so they can come with you.</p></details>
+          <details><summary>I had Spendwell. Is this the same app?</summary><p>Yes. It has a new name and everything you've added is still there.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- The docket -->
+    <section class="end" aria-labelledby="end-title">
+      <div class="frame end__in">
+        <div>
+          <h2 id="end-title">That'll be nothing, thanks.</h2>
+          <a class="get get--light" href="https://apps.apple.com/app/id6842816655">Get Fizcal on the App Store</a>
+        </div>
+        <div class="docket slip" data-docket>
+          <div class="paper">
+            <p class="paper__shop">FIZCAL</p>
+            <p class="paper__sub">Tax invoice, sort of</p>
+            <p class="paper__row"><span>1 Budget</span><b>0.00</b></p>
+            <p class="paper__row"><span>1 Bill splitter</span><b>0.00</b></p>
+            <p class="paper__row"><span>1 Shared list</span><b>0.00</b></p>
+            <p class="paper__row"><span>1 Shoebox of receipts</span><b>0.00</b></p>
+            <p class="paper__row"><span>Ads</span><b>None</b></p>
+            <p class="paper__row"><span>Accounts to make</span><b>None</b></p>
+            <p class="paper__row paper__total"><span>TOTAL</span><b>$0.00</b></p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
+  <!-- The app's own tab bar, doing the same job here. -->
+  <nav class="tabs" aria-label="Parts of Fizcal" data-tabs>
+    <a href="#split"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 2.5h14v19l-2.3-1.6-2.4 1.6-2.3-1.6-2.3 1.6-2.4-1.6L5 21.500zM8.300 7v1.700h7.400V7zm0 4v1.700h7.400V11zm0 4v1.700h4.600V15z" fill-rule="evenodd"/></svg>Split</a>
+    <a href="#shared"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="8" cy="8.500" r="3.300"/><circle cx="16.200" cy="7.600" r="3.600"/><path d="M1.800 18.500c0-3.300 2.700-5.400 6.200-5.400 1 0 1.900.2 2.700.5-1.500 1.200-2.300 2.900-2.300 4.900zM10 18.500c0-3.600 2.700-5.900 6.200-5.900s6.200 2.300 6.200 5.900z"/></g></svg>Shared</a>
+    <a href="#money"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3.600V13l6.700 6.700A9 9 0 1 1 11 3.600zM13 3a9 9 0 0 1 8.900 8.300H13zm.6 10.300h8.300a9 9 0 0 1-2.500 5.800z"/></svg>Money</a>
+    <a href="#receipts"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round" stroke-linejoin="round" d="m20 11.300-8.300 8.300a5 5 0 0 1-7.100-7.100l8.700-8.700a3.400 3.400 0 0 1 4.800 4.800l-8.600 8.600a1.700 1.700 0 0 1-2.400-2.400l7.800-7.800"/></svg>Receipts</a>
+    <a class="tabs__get" href="https://apps.apple.com/app/id6842816655">Get the app</a>
+  </nav>
+
   <footer class="foot">
     <div class="frame foot__in">
-      <p>© 2026 Lun Do</p>
-      <ul>
-        <li><a class="link" href="support.html">Support</a></li>
-        <li><a class="link" href="privacy.html">Privacy Policy</a></li>
-      </ul>
-      <p class="foot__note">This site uses no cookies and no analytics.</p>
+      <p>© 2026 Lun Do. This site has no cookies and no tracking.</p>
+      <p><a href="support.html">Support</a> <a href="privacy.html">Privacy policy</a></p>
     </div>
   </footer>
 </body>

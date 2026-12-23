@@ -1,48 +1,67 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fizcal Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fizcal support</title>
+  <meta name="description" content="Help with statements, shared lists, receipts and moving to a new iPhone.">
+  <meta name="theme-color" content="#0b7f69">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-  <main>
-    <nav>
-      <a href="./">Fizcal</a>
-      <a href="support.html" aria-current="page">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+<body class="doc">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="doc__top">
+    <header class="head frame">
+      <a class="mark" href="./"><img src="icon.png" width="34" height="34" alt="">Fizcal</a>
+      <nav class="head__nav" aria-label="More">
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </header>
+    <div class="frame">
+      <h1>Support</h1>
+      <p>Something not working, or an idea for Fizcal? Email <a href="mailto:notch.app.support26@gmail.com">notch.app.support26@gmail.com</a> and you'll get a reply.</p>
+    </div>
+  </div>
+  <main id="main" class="frame doc__in">
+    <h2>Statements</h2>
+    <h3>How do I get my bank statement in?</h3>
+    <p>Download your transactions from your bank's internet banking as a CSV, or save a PDF statement. In Fizcal, open Money, tap <b>Add a statement</b> and pick the file, or several at once. You can also share a statement straight to Fizcal from Mail or Files. <b>Get the CSV</b> in the app has the steps for the big Australian banks.</p>
+    <h3>Does it connect to my bank?</h3>
+    <p>No. Fizcal never asks for your bank login. It only reads the statements you give it.</p>
+    <h3>What if I add the same statement twice?</h3>
+    <p>Payments you've already got are left out, so nothing is counted twice.</p>
+    <h3>A payment is in the wrong category</h3>
+    <p>Tap it and pick the right one. Fizcal remembers, so other payments to that shop move too, and new ones go to the same place.</p>
+    <h3>Why are my amounts hidden?</h3>
+    <p>Money can be hidden or locked with Face ID, so your balances aren't on show when you hand someone your phone. Tap <b>Show Amounts</b> and unlock to see them. You can change this in Settings, in Money's menu.</p>
 
-    <h1>Support</h1>
-    <p class="lede">Something not working, or an idea for Fizcal? Email <a href="mailto:notch.app.support26@gmail.com">notch.app.support26@gmail.com</a> and you'll get a reply.</p>
+    <h2>Shared lists</h2>
+    <h3>How do I invite a mate?</h3>
+    <p>Open your list on the Shared tab, tap <b>Invite</b>, then <b>Send invite</b>, and pick where to send it. They need an iPhone with Fizcal and iCloud turned on. For anyone else, use <b>Add a mate by name</b> and put their costs in for them.</p>
+    <h3>My mate can't see what I added</h3>
+    <p>Lists update while Fizcal is open, so ask them to open the app. If either of you has no signal, it catches up once you're both back online.</p>
+    <h3>Can my mates see my statements?</h3>
+    <p>No. They only see what's in the list.</p>
 
-    <h2>How do I get my bank statement in?</h2>
-    <p>Download a CSV of your transactions from your bank's internet banking in a web browser, or save a PDF statement. Then in Fizcal open Money, tap +, then Choose a file. You can also share a statement straight to Fizcal from Mail or Files. The <strong>Get the CSV</strong> page in the app has the steps for the big Australian banks.</p>
+    <h2>Bills and receipts</h2>
+    <h3>A friend paid me back, but the bill still says they owe</h3>
+    <p>Fizcal ticks a bill off when your statement shows a payment from that person for exactly their share, within 60 days of the bill. If they paid a different amount, or that statement isn't in yet, tick them off on the bill yourself.</p>
+    <h3>A receipt didn't find its payment</h3>
+    <p>It's matched once the statement with that payment is added. You can also open the receipt and pick the payment yourself.</p>
 
-    <h2>Does it connect to my bank?</h2>
-    <p>No. Fizcal never asks for your bank login and makes no network requests. It only reads the statements you give it.</p>
-
-    <h2>A line is in the wrong category</h2>
-    <p>Tap it and pick the right one. Fizcal remembers, so that shop's other lines move too, and new ones go to the same place.</p>
-
-    <h2>Why are my amounts hidden?</h2>
-    <p>The Money tab can be locked with Face ID, so your balances aren't on show when you hand someone your phone. Tap Show Amounts and unlock to see them. The widget hides amounts while your iPhone is locked, too.</p>
-
-    <h2>A friend paid me back, but the bill still says they owe</h2>
-    <p>Fizcal ticks a bill off when your statement shows a payment from that person for exactly their share, within 60 days of the bill. If they paid a different amount, or the statement with it isn't in yet, tick them off on the bill yourself.</p>
-
-    <h2>How do I move to a new iPhone?</h2>
-    <p>Restoring your new iPhone from a backup of the old one brings everything across. Receipt photos are also kept in your own iCloud Drive, in the Fizcal folder (called Spendwell before version 1.3), and come back by themselves. To keep a copy of your bills and money yourself, use <strong>Back up bills and money</strong> in the Split tab's menu and save the file somewhere safe.</p>
-
-    <h2>Is it free?</h2>
-    <p>Yes. No ads, no subscription and no in-app purchases.</p>
-
-    <h2>Can I use it on an iPad?</h2>
+    <h2>The app</h2>
+    <h3>How do I move to a new iPhone?</h3>
+    <p>Restoring your new iPhone from a backup of the old one brings everything across. Fizcal also keeps a backup in your own iCloud Drive. To save a copy yourself, use <b>Back up bills and money</b> in the Split tab's menu.</p>
+    <h3>Is it free?</h3>
+    <p>Yes. No ads, no subscription and nothing to buy in the app.</p>
+    <h3>Can I use it on an iPad?</h3>
     <p>Not yet. Fizcal is built for iPhone.</p>
-
-    <footer>&copy; 2026 Lun Do</footer>
   </main>
+  <footer class="foot">
+    <div class="frame foot__in"><p>© 2026 Lun Do</p><p><a href="./">Back to Fizcal</a></p></div>
+  </footer>
 </body>
 </html>

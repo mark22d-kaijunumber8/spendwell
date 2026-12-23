@@ -1,43 +1,69 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fizcal Privacy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fizcal privacy</title>
+  <meta name="description" content="What stays on your iPhone, what goes to your mates, and why nothing comes to us.">
+  <meta name="theme-color" content="#0b7f69">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-  <main>
-    <nav>
-      <a href="./">Fizcal</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html" aria-current="page">Privacy</a>
-    </nav>
-
-    <h1>Privacy</h1>
-    <p class="lede">Fizcal collects nothing. There's no account, nothing is uploaded to us, and the app makes no network requests of its own.</p>
-
-    <h2>What is collected</h2>
-    <p>Nothing. Fizcal has no analytics, no advertising, no crash reporting service and no third-party code that sends anything anywhere. It never asks for your bank login.</p>
+<body class="doc">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="doc__top">
+    <header class="head frame">
+      <a class="mark" href="./"><img src="icon.png" width="34" height="34" alt="">Fizcal</a>
+      <nav class="head__nav" aria-label="More">
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+    <div class="frame">
+      <h1>Privacy</h1>
+      <p>Fizcal collects nothing. There's no account and nothing is sent to us. Your statements, bills and receipts stay with you, and only a list you choose to share goes to the mates you invite.</p>
+    </div>
+  </div>
+  <main id="main" class="frame doc__in">
+    <h2>What we collect</h2>
+    <p>Nothing. Fizcal has no analytics, no ads, no crash reporting service, and no one else's code that sends anything anywhere. It never asks for your bank login.</p>
 
     <h2>Where your information lives</h2>
-    <p>The statements you add, your bills, budgets, goals and receipt photos are stored on your iPhone, by the app, for the app. They're included in your iPhone's own backups, so restoring a new phone brings them with it. Deleting Fizcal deletes them.</p>
-    <p>Receipt photos you keep are also copied to your own iCloud Drive, in a Fizcal folder (called Spendwell before version 1.3), so they come back on a new iPhone. That's your iCloud account, run by Apple under Apple's privacy policy. We can't see it.</p>
-    <p>When you share something yourself, such as a bill summary to a friend, a backup file or a list of work expenses, it goes where you send it and nowhere else.</p>
+    <p>The statements you add, your bills, budgets, goals and receipt photos are kept on your iPhone, by the app, for the app. They're part of your iPhone's own backups. Deleting Fizcal deletes them from your iPhone.</p>
+    <p>Your receipts, statements, bills, budgets and goals are also backed up to your own iCloud Drive, in a folder called Fizcal (Spendwell before version 1.3), so they can come back on a new iPhone. That's your iCloud account, run by Apple under Apple's privacy policy. We can't see it.</p>
 
-    <h2>Camera, Face ID and notifications</h2>
-    <p>The camera is used to scan bills and receipts. The photos are read on your iPhone, and nothing is sent away to be read.</p>
-    <p>Face ID or your passcode can lock the Money tab. iOS handles that check; Fizcal only learns whether it passed, and never sees your face data.</p>
+    <h2>Shared lists</h2>
+    <p>A shared list only exists if you start one or accept an invite. These things then go through Apple's iCloud to the people in that list:</p>
+    <ul>
+      <li>the name you type in, and the character or photo you pick</li>
+      <li>the costs in the list: what each was, how much, the day, who paid and who shares it</li>
+      <li>a receipt photo, if you add one to a cost</li>
+      <li>payments you mark as made between you</li>
+    </ul>
+    <p>Your statements, budgets, bills and everything else in the app stay out of it. If you add a payment from your statement to a list, only that one cost goes in.</p>
+    <p>The list is kept in the iCloud account of whoever started it, and shared from there. We have no server for it, and can't see any of it. Syncing uses your iCloud account, so everyone in the list needs to be signed in to iCloud. Anyone with your invite link can join, so send it only to people you want in the list.</p>
+    <p>Whoever started a list can take people out or stop sharing it, and anyone else can leave. When sharing stops, everyone keeps a copy of what was in the list. When you leave, it comes off your iPhone.</p>
+
+    <h2>Things you send yourself</h2>
+    <p>When you share a bill, a backup file or your work expenses, it goes where you send it and nowhere else.</p>
+
+    <h2>Camera, photos, Face ID and notifications</h2>
+    <p>The camera scans bills and receipts, and you can pick a photo for yourself or a mate. Receipts are read on your iPhone, and nothing is sent away to be read.</p>
+    <p>Face ID or your passcode can hide your amounts or lock the Money tab. iOS does that check. Fizcal only learns whether it passed, and never sees your face data.</p>
     <p>Reminders, such as a bill coming up or a month's recap, are set up on your iPhone. They aren't sent from a server.</p>
 
+    <h2>This website</h2>
+    <p>It has no cookies and no tracking. An invite link keeps the list's name and the sender's name in the part of the link that your browser never sends to a website, so they aren't recorded here.</p>
+
     <h2>Changes</h2>
-    <p>If a future version of Fizcal ever collects anything, this page will say so before that version ships, and the App Store listing's privacy details will say so too.</p>
+    <p>If a future version of Fizcal ever collects anything, this page will say so before that version comes out, and so will the App Store page.</p>
 
     <h2>Contact</h2>
     <p>Questions about any of this: <a href="mailto:notch.app.support26@gmail.com">notch.app.support26@gmail.com</a>.</p>
-
-    <footer>Last updated 4 December 2026 &middot; &copy; 2026 Lun Do</footer>
   </main>
+  <footer class="foot">
+    <div class="frame foot__in"><p>© 2026 Lun Do. Last updated 23 December 2026.</p><p><a href="./">Back to Fizcal</a></p></div>
+  </footer>
 </body>
 </html>
